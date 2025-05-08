@@ -37,6 +37,6 @@ This project is beginner-friendly and focuses on practical learning. You'll gain
 
 ## 🌐 Persian Version
 
-To view this page in Persian, visit **[ویکی تجارت الکترونیک ساده](../fa/Home)**.
+To view this page in Persian, visit **[ویکی تجارت الکترونیک ساده](../fa)**.
 
 Explore the Wiki pages to dive deeper into each topic. Happy coding! 🎉
