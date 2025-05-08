@@ -4,8 +4,8 @@
 </p>
 Welcome to the **Simple Ecommerce** Wiki! This educational project is designed to help you learn how to build an e-commerce storefront with **React**. Please select your preferred language:
 
-- **[فارسی (Persian)](./Home-fa)**: <span dir='rtl'> مستندات به زبان فارسی برای کاربران فارسی‌زبان.</span>
-- **[English](./Home-en)**: Documentation in English for English-speaking users.
+- **[فارسی (Persian)](./fa/Home)**: <span dir='rtl'> مستندات به زبان فارسی برای کاربران فارسی‌زبان.</span>
+- **[English](./en/Home)**: Documentation in English for English-speaking users.
 
 ---
 
