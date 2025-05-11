@@ -1,6 +1,6 @@
 # Simple Ecommerce by React.js Wiki / آنلاین شاپ ساده با React.js
 <p dir="rtl">
-به ویکی پروژه **تجارت الکترونیک ساده** خوش آمدید! این پروژه آموزشی برای یادگیری توسعه یک فروشگاه آنلاین با **React** طراحی شده است. لطفاً زبان مورد نظر خود را انتخاب کنید:
+به ویکی پروژه **آنلاین شاپ ساده** خوش آمدید! این پروژه آموزشی برای یادگیری توسعه یک فروشگاه آنلاین با **React** طراحی شده است. لطفاً زبان مورد نظر خود را انتخاب کنید:
 </p>
 Welcome to the **Simple Ecommerce** Wiki! This educational project is designed to help you learn how to build an e-commerce storefront with **React**. Please select your preferred language:
 
